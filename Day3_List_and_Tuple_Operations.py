@@ -1,6 +1,4 @@
 #Task 1: Student Marks Management (List)
-from itertools import product
-
 # Write a Python program to manage and analyze the marks of students using a list.
 # Requirements:
 
