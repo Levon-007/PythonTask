@@ -14,8 +14,8 @@ cp = sum(cp)
 sp = sum(sp)
 
 if sp>cp:
-    profit = ((sp - cp) / sp)*100
+    profit = ((sp - cp) / cp)*100
     print("Total Profit percentage after a week is",profit,"%")
 else:
-    loss = ((cp - sp) / sp)*100
+    loss = ((cp - sp) / cp)*100
     print("Total Loss percentage after a week is",loss,"%")
