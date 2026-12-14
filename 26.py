@@ -3,7 +3,7 @@
 
 from abc import ABC, abstractmethod
 
-class Employee:
+class Employee(ABC):
     def __init__(self):
         self.salary = 125 # salary per hour
         self.full_time = 8 # hours per day
@@ -36,7 +36,7 @@ parttime.calculate_salary()
 # 2. Online Payment System
 # Create an abstract class Payment with an abstract method make_payment(). Implement it in UPI, CreditCard, and NetBanking, each with its own payment process.
 
-class Payment:   
+class Payment(ABC):   
     @abstractmethod
     def make_payment(self):
         pass
